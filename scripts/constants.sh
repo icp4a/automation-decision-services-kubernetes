@@ -6,9 +6,9 @@ olm_version=v0.27.0
 ads_channel_previous_version="v24.0,v24.1" 
 
 licensing_service_channel=v4.2
-licensing_service_target_version="4.2.25"
+licensing_service_target_version="4.2.26"
 cert_manager_channel=v4.2
-cert_manager_target_version="4.2.24"
+cert_manager_target_version="4.2.25"
 ads_channel=v25.0
 common_services_version=4.19.3 # Common Service version to install
 
@@ -21,11 +21,11 @@ cs_maximal_version_for_upgrade="5.0.0" # Maximal supported Common Service versio
 cs_minimal_version_for_ifix="4.12.0" # Minimal supported Common Service version before upgrading for ifix
 cs_maximal_version_for_ifix="5.0.0" # Maximal supported Common Service version before upgrading for ifix
 
-licensing_catalog_image="icr.io/cpopen/ibm-licensing-catalog@sha256:4792e438543d715ff01a6f60b95bd1ecef7d4b3e24e27ca1be969b38e7ca2052" # IBM License Manager 4.2.25 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-licensing/4.2.25/OLM/catalog-sources.yaml
-cert_manager_catalog_image="icr.io/cpopen/ibm-cert-manager-operator-catalog@sha256:f9b9562ea1dac3571cc23b8b2223e2d594ae7ffe17177032e8032c058c173716" # IBM Certificate Manager 4.2.24 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cert-manager/4.2.24/OLM/catalog-sources.yaml
+licensing_catalog_image="icr.io/cpopen/ibm-licensing-catalog@sha256:ac0e40ab5d64d0615347280b23ae354c19421d29d2a1b8e315ed96d451d8c9fc" # IBM License Manager 4.2.26 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-licensing/4.2.26/OLM/catalog-sources.yaml
+cert_manager_catalog_image="icr.io/cpopen/ibm-cert-manager-operator-catalog@sha256:dba0a5eb7ef0aa7bbfa208e6349044b368d3439d0622e3f3f8afef7944105190" # IBM Certificate Manager 4.2.25 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cert-manager/4.2.25/OLM/catalog-sources.yaml
 
-cs_catalog_image="icr.io/cpopen/ibm-cs-install-catalog@sha256:8ec932814004deaa28ee8c32440b2baa58b21aa7f2989b33659a95aa19c877a6" # IBM Cloud Foundational Services 4.19.3 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cs-install/4.19.3/OLM/catalog-sources.yaml
-cs_im_catalog_image="icr.io/cpopen/ibm-iam-operator-catalog@sha256:38f8b86f2adb55e5c620cd6f4be9fbe5644314fb36627efdd1e517c78bd000e2" # IBM CS IM Operator Catalog 4.18.2 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cs-iam/4.18.2/OLM/catalog-sources.yaml
-zen_catalog_image="icr.io/cpopen/ibm-zen-operator-catalog@sha256:77374759f3ce95a798f7f3aa143fdb650400eee08217ca48ab6c1237dcb9277a" # IBM Zen Operator Catalog 6.10.7+20260901.133040.21 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-zen/6.10.7%2B20260901.133040.21/OLM/catalog-sources.yaml
-ibm_pg_catalog_image="icr.io/cpopen/ibm-pg-operator-catalog@sha256:18438a0894751d9c225347a762ddc7994a055176a8a3983fea03960caa4fd02f" # IBM PG Catalog v28.4.5 from https://github.ibm.com/ibm-pg/ibm-pg-operator/releases/tag/v28.4.5
-ads_catalog_image="icr.io/cpopen/ibm-ads-operator-catalog@sha256:1e3e88c95e3e0506374305a8d2bbe161b72a0454b86c1f0de152ad4d582e8df8" # 25.0.0-IF007
+cs_catalog_image="icr.io/cpopen/ibm-cs-install-catalog@sha256:093d00305d3cd0a1c09eac1f6dbf2a734482b2cc1c4c234f5a2ee3a2bd30311c" # IBM Cloud Foundational Services 4.19.4 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cs-install/4.19.4/OLM/catalog-sources.yaml
+cs_im_catalog_image="icr.io/cpopen/ibm-iam-operator-catalog@sha256:bcb496c21cada7ad7c107fa92d98bd5e3f7498ec17363188ef4d9ace53e2ee9e" # IBM CS IM Operator Catalog 4.18.3 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-cs-iam/4.18.3/OLM/catalog-sources.yaml
+zen_catalog_image="icr.io/cpopen/ibm-zen-operator-catalog@sha256:f36585ad0f278b26fccf617adc39b3ce93e5dbf6bda54b72ea1063bbb226d01b" # IBM Zen Operator Catalog 6.10.8+20260929.112719.45 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-zen/6.10.8%2B20260929.112719.45/OLM/catalog-sources.yaml
+ibm_pg_catalog_image="icr.io/cpopen/ibm-pg-operator-catalog@sha256:70f8c8e3961809ced95394e3eee01aac759c2bc36e34612f688bd83a55c33675" # IBM PG Catalog v28.4.8 from https://github.com/IBM/cloud-pak/blob/master/repo/case/ibm-pg-operator/28.4.8/OLM/catalog-sources.yaml
+ads_catalog_image="icr.io/cpopen/ibm-ads-operator-catalog@sha256:295306a59f5f0c25534136acf270facbdf6da50c552074cc7d6a90670a74bc2e" # 25.0.0-IF008
